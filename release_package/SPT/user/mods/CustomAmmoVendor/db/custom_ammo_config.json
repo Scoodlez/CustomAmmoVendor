@@ -1,0 +1,21 @@
+{
+  "BaseAmmoTemplateId": "56d59d3ad2720bdb418b4577",
+  "TraderId": "54cb50c76803fa8b248b4571",
+  "LoyaltyLevel": 1,
+  "StackSize": 1000,
+  "BuyRestrictionMax": 0,
+  "PriceRoubles": 100,
+  "Stats": {
+    "Name": "Custom 9x19 AP",
+    "ShortName": "9AP",
+    "Description": "Experimental armor-piercing 9x19mm round. Higher penetration than standard service ammunition.",
+    "Damage": 75,
+    "PenetrationPower": 100,
+    "ArmorDamage": 34.0,
+    "InitialSpeed": 415.0,
+    "BallisticCoeficient": 0.143,
+    "FragmentationChance": 0,
+    "RicochetChance": 0,
+    "StackMaxSize": 200
+  }
+}

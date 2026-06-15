@@ -1,0 +1,13 @@
+{
+  "name": "CustomAmmoVendor",
+  "version": "1.0.0",
+  "main": "CustomAmmoVendor.dll",
+  "license": "MIT",
+  "author": "Scoodlez",
+  "akiVersion": "~4.0.0",
+  "loadBefore": [],
+  "loadAfter": [],
+  "incompatibilities": [],
+  "isBundleMod": false,
+  "modDependencies": {}
+}
