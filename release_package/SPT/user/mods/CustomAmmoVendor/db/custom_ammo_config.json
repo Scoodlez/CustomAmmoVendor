@@ -1,21 +1,92 @@
 {
-  "BaseAmmoTemplateId": "56d59d3ad2720bdb418b4577",
-  "TraderId": "54cb50c76803fa8b248b4571",
-  "LoyaltyLevel": 1,
-  "StackSize": 1000,
-  "BuyRestrictionMax": 0,
-  "PriceRoubles": 100,
-  "Stats": {
-    "Name": "Custom 9x19 AP",
-    "ShortName": "9AP",
-    "Description": "Experimental armor-piercing 9x19mm round. Higher penetration than standard service ammunition.",
-    "Damage": 75,
-    "PenetrationPower": 100,
-    "ArmorDamage": 34.0,
-    "InitialSpeed": 415.0,
-    "BallisticCoeficient": 0.143,
-    "FragmentationChance": 0,
-    "RicochetChance": 0,
-    "StackMaxSize": 200
-  }
+  "Rounds": [
+    {
+      "ItemId": "67a1b2c3d4e5f6a7b8c9d001",
+      "BaseAmmoTemplateId": "56d59d3ad2720bdb418b4577",
+      "TraderId": "54cb50c76803fa8b248b4571",
+      "LoyaltyLevel": 1,
+      "StackSize": 99999,
+      "BuyRestrictionMax": 0,
+      "PriceRoubles": 100,
+      "Stats": {
+        "Name": "Custom 9x19 AP",
+        "ShortName": "9AP",
+        "Description": "Experimental AP round.",
+        "Damage": 75,
+        "PenetrationPower": 100,
+        "ArmorDamage": 34.0,
+        "InitialSpeed": 415.0,
+        "BallisticCoeficient": 0.143,
+        "FragmentationChance": 0,
+        "RicochetChance": 0,
+        "StackMaxSize": 1000
+      }
+    },
+    {
+      "ItemId": "67a1b2c3d4e5f6a7b8c9d002",
+      "BaseAmmoTemplateId": "5887431f2459777e1612938f",
+      "TraderId": "54cb50c76803fa8b248b4571",
+      "LoyaltyLevel": 1,
+      "StackSize": 99999,
+      "BuyRestrictionMax": 0,
+      "PriceRoubles": 100,
+      "Stats": {
+        "Name": "7.62x54R SP AP",
+        "ShortName": "SP AP",
+        "Description": "180gr Soft Point Boat Tail large game cartridge designed for greater stopping power.",
+        "Damage": 300,
+        "PenetrationPower": 100,
+        "ArmorDamage": 56,
+        "InitialSpeed": 703.0,
+        "BallisticCoeficient": 0.338,
+        "FragmentationChance": 0,
+        "RicochetChance": 0,
+        "StackMaxSize": 1000
+      }
+    },
+	{
+      "ItemId": "67a1b2c3d4e5f6a7b8c9d003",
+      "BaseAmmoTemplateId": "59e6542b86f77411dc52a77a",
+      "TraderId": "54cb50c76803fa8b248b4571",
+      "LoyaltyLevel": 1,
+      "StackSize": 99999,
+      "BuyRestrictionMax": 0,
+      "PriceRoubles": 100,
+      "Stats": {
+        "Name": "patron_366_TKM_FMJ +P",
+        "ShortName": "SP AP",
+        "Description": "Giant can of whoopass in a large slug round.",
+        "Damage": 100,
+        "PenetrationPower": 100,
+        "ArmorDamage": 56,
+        "InitialSpeed": 580,
+        "BallisticCoeficient": 0.202,
+        "FragmentationChance": 0,
+        "RicochetChance": 0,
+        "StackMaxSize": 1000
+      }
+    },  
+	{
+      "ItemId": "67a1b2c3d4e5f6a7b8c9d004",
+      "BaseAmmoTemplateId": "56dff4a2d2720bbd668b456a",
+      "TraderId": "54cb50c76803fa8b248b4571",
+      "LoyaltyLevel": 1,
+      "StackSize": 99999,
+      "BuyRestrictionMax": 0,
+      "PriceRoubles": 100,
+      "Stats": {
+        "Name": "Custom Scav Poison Bullet",
+        "ShortName": "5.45 Blyatt",
+        "Description": "Cheeki breeki iv damke. Hit them with the old one two.",
+        "Damage": 75,
+        "PenetrationPower": 100,
+        "ArmorDamage": 56,
+        "InitialSpeed": 580,
+        "BallisticCoeficient": 0.202,
+        "FragmentationChance": 0,
+        "RicochetChance": 0,
+        "StackMaxSize": 600
+      }
+    } 
+  ]
 }

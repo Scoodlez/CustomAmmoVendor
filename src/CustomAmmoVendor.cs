@@ -284,9 +284,9 @@ namespace CustomAmmoVendor
                 }
 
                 customAmmo.Id = round.ItemId;
+                var stats = round.Stats;
 
                 // ── Apply stat overrides ──
-                var stats = round.Stats;
                 customAmmo.Properties.Damage              = stats.Damage;
                 customAmmo.Properties.PenetrationPower    = stats.PenetrationPower;
                 customAmmo.Properties.ArmorDamage         = stats.ArmorDamage;
@@ -298,6 +298,44 @@ namespace CustomAmmoVendor
 
                 // ── Register in item database ──
                 items[round.ItemId] = customAmmo;
+
+                // ── Add our new ammo ID to every magazine/chamber filter that already
+                //    accepts the base ammo. Tarkov magazines AND weapon chambers whitelist
+                //    exact item IDs in Properties.Filters[].Filter — caliber match alone is
+                //    not enough for a round to be loadable. Cartridges = magazine well slots,
+                //    Chambers = direct weapon chamber slots (bolt-actions, break-actions, and
+                //    the chamber round on many semi-autos). Both must be patched or the round
+                //    will show up in the trader but refuse to load/fire. ──
+                int patchedSlots = 0;
+                foreach (var item in items.Values)
+                {
+                    if (item.Properties is null)
+                        continue;
+
+                    var slotGroups = new[] { item.Properties.Cartridges, item.Properties.Chambers };
+
+                    foreach (var slotGroup in slotGroups)
+                    {
+                        if (slotGroup is null) continue;
+
+                        foreach (var slot in slotGroup)
+                        {
+                            var filters = slot.Properties?.Filters;
+                            if (filters is null) continue;
+
+                            foreach (var filter in filters)
+                            {
+                                if (filter.Filter is null) continue;
+                                if (filter.Filter.Contains(round.BaseAmmoTemplateId))
+                                {
+                                    filter.Filter.Add(round.ItemId);
+                                    patchedSlots++;
+                                }
+                            }
+                        }
+                    }
+                }
+                logger.Info($"[CustomAmmoVendor] '{stats.Name}' added to {patchedSlots} magazine/chamber filter(s).");
 
                 // ── Inject locale strings ──
                 if (locales?.Global is not null)
